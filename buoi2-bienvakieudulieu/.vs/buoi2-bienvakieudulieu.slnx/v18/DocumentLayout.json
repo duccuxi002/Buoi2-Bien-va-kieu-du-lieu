@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\buoi2-bien va kieu du lieu\\Buoi2-Bien-va-kieu-du-lieu\\buoi2-bienvakieudulieu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{66BC9D54-4A66-D7FE-E89B-F39F1CF807EB}|buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu.csproj|d:\\c#\\buoi2-bien va kieu du lieu\\buoi2-bien-va-kieu-du-lieu\\buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66BC9D54-4A66-D7FE-E89B-F39F1CF807EB}|buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu.csproj|solutionrelative:buoi2-bienvakieudulieu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66BC9D54-4A66-D7FE-E89B-F39F1CF807EB}|buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu.csproj|d:\\c#\\buoi2-bien va kieu du lieu\\buoi2-bien-va-kieu-du-lieu\\buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{66BC9D54-4A66-D7FE-E89B-F39F1CF807EB}|buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu.csproj|solutionrelative:buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66BC9D54-4A66-D7FE-E89B-F39F1CF807EB}|buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu.csproj|d:\\c#\\buoi2-bien va kieu du lieu\\buoi2-bien-va-kieu-du-lieu\\buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{66BC9D54-4A66-D7FE-E89B-F39F1CF807EB}|buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu.csproj|solutionrelative:buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EED4AEB-924A-FE35-B29A-0DFDC247B9DF}|buoi_2\\buoi_2.csproj|d:\\c#\\buoi2-bien va kieu du lieu\\buoi2-bien-va-kieu-du-lieu\\buoi2-bienvakieudulieu\\buoi_2\\buoi_2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3EED4AEB-924A-FE35-B29A-0DFDC247B9DF}|buoi_2\\buoi_2.csproj|solutionrelative:buoi_2\\buoi_2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EED4AEB-924A-FE35-B29A-0DFDC247B9DF}|buoi_2\\buoi_2.csproj|d:\\c#\\buoi2-bien va kieu du lieu\\buoi2-bien-va-kieu-du-lieu\\buoi2-bienvakieudulieu\\buoi_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EED4AEB-924A-FE35-B29A-0DFDC247B9DF}|buoi_2\\buoi_2.csproj|solutionrelative:buoi_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF2824E4-2687-4D5A-91B5-6F6CC935D4F3}|WpfApp1\\WpfApp1.csproj|d:\\c#\\buoi2-bien va kieu du lieu\\buoi2-bien-va-kieu-du-lieu\\buoi2-bienvakieudulieu\\wpfapp1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FF2824E4-2687-4D5A-91B5-6F6CC935D4F3}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF2824E4-2687-4D5A-91B5-6F6CC935D4F3}|WpfApp1\\WpfApp1.csproj|d:\\c#\\buoi2-bien va kieu du lieu\\buoi2-bien-va-kieu-du-lieu\\buoi2-bienvakieudulieu\\wpfapp1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF2824E4-2687-4D5A-91B5-6F6CC935D4F3}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "buoi2-bienvakieudulieu",
+              "DocumentMoniker": "D:\\C#\\buoi2-bien va kieu du lieu\\Buoi2-Bien-va-kieu-du-lieu\\buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu.csproj",
+              "RelativeDocumentMoniker": "buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu.csproj",
+              "ToolTip": "D:\\C#\\buoi2-bien va kieu du lieu\\Buoi2-Bien-va-kieu-du-lieu\\buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu.csproj",
+              "RelativeToolTip": "buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-26T16:08:09.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C#\\buoi2-bien va kieu du lieu\\Buoi2-Bien-va-kieu-du-lieu\\buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu\\Program.cs",
+              "RelativeDocumentMoniker": "buoi2-bienvakieudulieu\\Program.cs",
+              "ToolTip": "D:\\C#\\buoi2-bien va kieu du lieu\\Buoi2-Bien-va-kieu-du-lieu\\buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu\\Program.cs",
+              "RelativeToolTip": "buoi2-bienvakieudulieu\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwEAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T13:59:52.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\C#\\buoi2-bien va kieu du lieu\\Buoi2-Bien-va-kieu-du-lieu\\buoi2-bienvakieudulieu\\WpfApp1\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\C#\\buoi2-bien va kieu du lieu\\Buoi2-Bien-va-kieu-du-lieu\\buoi2-bienvakieudulieu\\WpfApp1\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp1\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T15:24:31.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "buoi_2.csproj",
+              "DocumentMoniker": "D:\\C#\\buoi2-bien va kieu du lieu\\Buoi2-Bien-va-kieu-du-lieu\\buoi2-bienvakieudulieu\\buoi_2\\buoi_2.csproj",
+              "RelativeDocumentMoniker": "buoi_2\\buoi_2.csproj",
+              "ToolTip": "D:\\C#\\buoi2-bien va kieu du lieu\\Buoi2-Bien-va-kieu-du-lieu\\buoi2-bienvakieudulieu\\buoi_2\\buoi_2.csproj",
+              "RelativeToolTip": "buoi_2\\buoi_2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-26T14:04:07.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C#\\buoi2-bien va kieu du lieu\\Buoi2-Bien-va-kieu-du-lieu\\buoi2-bienvakieudulieu\\buoi_2\\Program.cs",
+              "RelativeDocumentMoniker": "buoi_2\\Program.cs",
+              "ToolTip": "D:\\C#\\buoi2-bien va kieu du lieu\\Buoi2-Bien-va-kieu-du-lieu\\buoi2-bienvakieudulieu\\buoi_2\\Program.cs",
+              "RelativeToolTip": "buoi_2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T14:03:57.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\C#\\buoi2-bien va kieu du lieu\\Buoi2-Bien-va-kieu-du-lieu\\buoi2-bienvakieudulieu\\WpfApp1\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp1\\MainWindow.xaml",
+              "ToolTip": "D:\\C#\\buoi2-bien va kieu du lieu\\Buoi2-Bien-va-kieu-du-lieu\\buoi2-bienvakieudulieu\\WpfApp1\\MainWindow.xaml",
+              "RelativeToolTip": "WpfApp1\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-26T15:24:32.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "buoi2-bienvakieudulieu.csproj",
+              "DocumentMoniker": "D:\\C#\\buoi2-bien va kieu du lieu\\Buoi2-Bien-va-kieu-du-lieu\\buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu.csproj",
+              "RelativeDocumentMoniker": "buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu.csproj",
+              "ToolTip": "D:\\C#\\buoi2-bien va kieu du lieu\\Buoi2-Bien-va-kieu-du-lieu\\buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu.csproj",
+              "RelativeToolTip": "buoi2-bienvakieudulieu\\buoi2-bienvakieudulieu.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-26T14:02:33.283Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

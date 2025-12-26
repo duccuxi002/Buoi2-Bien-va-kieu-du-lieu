@@ -1,0 +1,15 @@
+D:\C#\buoi2-bien va kieu du lieu\Buoi2-Bien-va-kieu-du-lieu\buoi2-bienvakieudulieu\buoi_2\bin\Debug\net8.0\buoi_2.exe
+D:\C#\buoi2-bien va kieu du lieu\Buoi2-Bien-va-kieu-du-lieu\buoi2-bienvakieudulieu\buoi_2\bin\Debug\net8.0\buoi_2.deps.json
+D:\C#\buoi2-bien va kieu du lieu\Buoi2-Bien-va-kieu-du-lieu\buoi2-bienvakieudulieu\buoi_2\bin\Debug\net8.0\buoi_2.runtimeconfig.json
+D:\C#\buoi2-bien va kieu du lieu\Buoi2-Bien-va-kieu-du-lieu\buoi2-bienvakieudulieu\buoi_2\bin\Debug\net8.0\buoi_2.dll
+D:\C#\buoi2-bien va kieu du lieu\Buoi2-Bien-va-kieu-du-lieu\buoi2-bienvakieudulieu\buoi_2\bin\Debug\net8.0\buoi_2.pdb
+D:\C#\buoi2-bien va kieu du lieu\Buoi2-Bien-va-kieu-du-lieu\buoi2-bienvakieudulieu\buoi_2\obj\Debug\net8.0\buoi_2.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\buoi2-bien va kieu du lieu\Buoi2-Bien-va-kieu-du-lieu\buoi2-bienvakieudulieu\buoi_2\obj\Debug\net8.0\buoi_2.AssemblyInfoInputs.cache
+D:\C#\buoi2-bien va kieu du lieu\Buoi2-Bien-va-kieu-du-lieu\buoi2-bienvakieudulieu\buoi_2\obj\Debug\net8.0\buoi_2.AssemblyInfo.cs
+D:\C#\buoi2-bien va kieu du lieu\Buoi2-Bien-va-kieu-du-lieu\buoi2-bienvakieudulieu\buoi_2\obj\Debug\net8.0\buoi_2.csproj.CoreCompileInputs.cache
+D:\C#\buoi2-bien va kieu du lieu\Buoi2-Bien-va-kieu-du-lieu\buoi2-bienvakieudulieu\buoi_2\obj\Debug\net8.0\buoi_2.sourcelink.json
+D:\C#\buoi2-bien va kieu du lieu\Buoi2-Bien-va-kieu-du-lieu\buoi2-bienvakieudulieu\buoi_2\obj\Debug\net8.0\buoi_2.dll
+D:\C#\buoi2-bien va kieu du lieu\Buoi2-Bien-va-kieu-du-lieu\buoi2-bienvakieudulieu\buoi_2\obj\Debug\net8.0\refint\buoi_2.dll
+D:\C#\buoi2-bien va kieu du lieu\Buoi2-Bien-va-kieu-du-lieu\buoi2-bienvakieudulieu\buoi_2\obj\Debug\net8.0\buoi_2.pdb
+D:\C#\buoi2-bien va kieu du lieu\Buoi2-Bien-va-kieu-du-lieu\buoi2-bienvakieudulieu\buoi_2\obj\Debug\net8.0\buoi_2.genruntimeconfig.cache
+D:\C#\buoi2-bien va kieu du lieu\Buoi2-Bien-va-kieu-du-lieu\buoi2-bienvakieudulieu\buoi_2\obj\Debug\net8.0\ref\buoi_2.dll
